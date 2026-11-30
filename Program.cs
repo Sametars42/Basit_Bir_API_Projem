@@ -7,21 +7,21 @@ var kisiler = new List<Kisi>
 {
     new(1, "Samet", "Konya"),
     new(2, "Ayse", "Bursa"),
-    new(3, "Buðra", "Ankara"),
+    new(3, "BuÄŸra", "Ankara"),
     new(4, "Selinay", "Afyon"),
     new(5, "Bilal", "Bursa"),
-    new(6, "Sude", "Ýzmir"),
-    new(7, "Yasemin", "Muþ"),
-    new(8, "Tarýk", "Adana"),
+    new(6, "Sude", "Ä°zmir"),
+    new(7, "Yasemin", "MuÅŸ"),
+    new(8, "TarÄ±k", "Adana"),
     new(9, "Fatma", "Konya"),
     new(10, "Furkan", "Gebze")
 
 };
 
-// Yardim Kismi
+// Kullanicilara yardim Kismi
 app.MapGet("/", () => new
 {
-    mesaj = "Kiþiler API' si Çalýþýyor",
+    mesaj = "KiÅŸiler API' si Ã‡alÄ±ÅŸÄ±yor",
     endpoints = new[]
     {
         "GET /kisiler -> Tum kisileri listeler",
