@@ -10,4 +10,4 @@ Projenin temel amacı; modern bir API mimarisinin nasıl çalıştığını gös
 ## Teknolojiler
 * C# / .NET Core
 * ASP.NET Core Web API
-* Postman
+* Test için postman
